@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://grift.rs">grift.rs</a>
+  <a href="https://mogy.la">mogy.la</a>
   ·
   <a href="https://github.com/gold-silver-copper">Profile</a>
   ·
@@ -16,7 +16,7 @@
 
 | Project | What is it? | Links |
 | --- | --- | --- |
-| [`grift`](https://github.com/gold-silver-copper/grift) | A `no_std`, `no_alloc`, `no_unsafe` Lisp for bare-metal devices with first-class operatives and first-class mutable environments. | [site](https://grift.rs) |
+| [`grift`](https://github.com/gold-silver-copper/grift) | A `no_std`, `no_alloc`, `no_unsafe` Lisp for bare-metal devices with first-class operatives and first-class mutable environments. | [site](https://mogy.la) |
 | [`CuTTY`](https://github.com/gold-silver-copper/CuTTY) | World's fastest™ terminal emulator. A `wgpu` fork of `alacritty` | [crate](https://crates.io/crates/cutty) |
 | [`english`](https://github.com/gold-silver-copper/english) | World's fastest™ English inflector, decliner, and conjugator. | - |
 | [`koh`](https://github.com/gold-silver-copper/koh) | A peer-to-peer remote shell inspired by `mosh`, built on `iroh`. No SSH, no open ports, no accounts. | [crate](https://crates.io/crates/koh) |
